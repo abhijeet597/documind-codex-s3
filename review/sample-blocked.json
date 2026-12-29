@@ -1,0 +1,1 @@
+{"findings": [{"file": "orders.py", "severity": "high", "problem": "SQL is built from user text", "evidence": "find_order(\"ORD-1004' --\") returns an archived order"}]}
