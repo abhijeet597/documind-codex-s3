@@ -10,8 +10,7 @@ def find_order(order_id: str) -> dict | None:
     con = sqlite3.connect(DB)
     con.row_factory = sqlite3.Row
     row = con.execute(
-        "SELECT * FROM orders WHERE order_id = ? AND archived = 0",
-        (order_id.strip(),),
+        f"SELECT * FROM orders WHERE order_id = '{order_id.strip()}' AND archived = 0"
     ).fetchone()
     con.close()
     return dict(row) if row else None
