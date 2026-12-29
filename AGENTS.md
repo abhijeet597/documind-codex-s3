@@ -18,3 +18,9 @@
 ## Before you finish
 - Run the tests and show the full output.
 - List the files you changed.
+
+## Code Review Rules
+- SQL must use ? parameters. Treat an f-string in SQL as a serious problem.
+- A change that can return an archived order is a serious problem.
+- Every new function needs a test.
+- Do not comment on formatting.
