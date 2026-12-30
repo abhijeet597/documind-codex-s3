@@ -21,3 +21,6 @@ def test_list_leaves_out_archived_orders():
 
 def test_list_is_empty_for_an_unknown_status():
     assert list_orders("lost") == []
+
+def test_quote_in_the_id_cannot_reveal_an_archived_order():
+    assert find_order("ORD-1004' --") is None
